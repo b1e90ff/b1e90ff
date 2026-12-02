@@ -1,6 +1,6 @@
 I am Niklas Tat, Senior Backend & Platform Engineer from Switzerland. I build backend systems and keep them secure and reliable, on our own servers as well as in the cloud.
 
-**Website:** [tat.systems](https://tat.systems/en-US) · **LinkedIn:** [Niklas Tat](https://linkedin.com/in/niklas-tat-5219a024b) · **Email:** [niklas@tat.systems](mailto:niklas@tat.systems)
+**Website:** [tat.systems](https://tat.systems) · **LinkedIn:** [Niklas Tat](https://linkedin.com/in/niklas-tat-5219a024b) · **Email:** [niklas@tat.systems](mailto:niklas@tat.systems)
 
 ## Focus
 
@@ -8,12 +8,6 @@ I am Niklas Tat, Senior Backend & Platform Engineer from Switzerland. I build ba
 - Platform: Linux servers, Kubernetes, Google Cloud, GitHub Actions, GitOps
 - Security and operations: hardening, DDoS defence, identity and access, monitoring, on-call
 
-## Projects
+My projects are on [my website](https://tat.systems/en-US/projects). Planning a project, hiring, or just comparing notes? [Write to me](https://tat.systems/en-US/contact).
 
-- [service-portfolio](https://github.com/b1e90ff/service-portfolio): my website, server-side rendered in Rust
-- [action-semantic-release](https://github.com/b1e90ff/action-semantic-release): GitHub Action for versioning and releases with Conventional Commits
-- [action-helm-chart](https://github.com/b1e90ff/action-helm-chart): GitHub Action that finds, lints and publishes Helm charts
-
-Planning a project, hiring, or just comparing notes? [Write to me](https://tat.systems/en-US/contact).
-
-[![Island world of tat.systems: two dogs playing on a floating low-poly island](assets/island.webp)](https://tat.systems/en-US)
+[![Island world of tat.systems: two dogs playing on a floating low-poly island](assets/island.webp)](https://tat.systems)
